@@ -17,8 +17,9 @@ Children:
   - Name: MinimumMessageSecurityMode
     Id: g=4fc23071f176344e6d3a4ea54651ba27
     Type: PropertyType
-    DataType: MessageSecurityModeEnum
+    DataType: ns=10;MessageSecurityModeEnum
   - Name: MinimumSecurityPolicy
     Id: g=c2017858883d6296f7cb6f46a6cc1a21
     Type: PropertyType
-    DataType: SecurityPolicyEnum
+    DataType: ns=10;SecurityPolicyEnum
+- File: OPCUAClient1/OPCUAClient1.yaml

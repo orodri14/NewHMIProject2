@@ -33,16 +33,20 @@ Project:
    Uri: 'urn:FTOptix:OPCUAServer'
    Module: FTOptix.OPCUAServer
    Version: 1.2
+  11:
+   Uri: 'urn:FTOptix:OPCUAClient'
+   Module: FTOptix.OPCUAClient
+   Version: 2.0
  Statistics:
-  TotalNodeCount: 93
-  Objects: 37
+  TotalNodeCount: 102
+  Objects: 39
   ObjectTypes: 0
-  Variables: 56
+  Variables: 63
   VariableTypes: 0
   DataTypes: 0
   Methods: 0
-  References: 6
+  References: 15
   ReferenceTypes: 0
-  Files: 24
+  Files: 25
  Nodes:
  - File: Nodes/NewHMIProject2.yaml
