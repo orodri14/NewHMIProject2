@@ -1,3 +1,73 @@
 Name: DataStores
 Id: g=04d3e47e5172220fadc9879b75f5948c
 Type: DataStoresCategoryFolder
+Children:
+- Name: EmbeddedDatabase1
+  Id: g=41578f5cfcd2ee428beb13687af67a33
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=b3f0f0a58a1ebac098fc0ac1e149e7aa
+    Type: BaseObjectType
+  - Class: Reference
+    Target: ns=12;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=12;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=33388c785659c0952f4a7edb427e4ac1
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=d4175105ac84d8b2cfb94796324a21a5
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=afd9d66d610bdf2cde2c9762979fdc15
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=a9e5e8e012476ec39970571f2a415d73
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=11;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=11;i=59
+    Direction: Forward
