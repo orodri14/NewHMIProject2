@@ -1,39 +1,51 @@
 Name: Model
+Id: g=36d746d8b6530dbe2b16a0b9e02ffc3e
 Type: ModelCategoryFolder
 Children:
 - Name: Object1
+  Id: g=5c66171560dee47e5b2c38ec201b4b5d
   Type: BaseObjectType
 - Name: Variable1
+  Id: g=7642151fe6da933a11f5b436f9d3bb62
   Type: BaseDataVariableType
   DataType: Int32
 - Name: Variable2
+  Id: g=3037f8da9075814c8a6cda4fd17e41d4
   Type: BaseDataVariableType
   DataType: Int32
 - Name: AnalogVariable1
+  Id: g=996e1dd6dfa9f99a282f6208aba0b78b
   Type: AnalogItemType
   DataType: Float
   Children:
   - Name: EURange
+    Id: g=d221c11d697251b11a0753b70c3fb862
     Type: RangeType
     DataType: Range
     Children:
     - Name: Low
+      Id: g=8d27fd36f6a1355e10801916026ddc1a
       Type: BaseDataVariableType
       DataType: Double
     - Name: High
+      Id: g=66e194f6cd03a8af0c873f327fa77cf4
       Type: BaseDataVariableType
       DataType: Double
 - Name: AnalogVariable2
+  Id: g=acd2fabab630eaccacb5b9c8f1d2d25a
   Type: AnalogItemType
   DataType: Float
   Children:
   - Name: EURange
+    Id: g=2d9b45e189144c098281a1f2075697aa
     Type: RangeType
     DataType: Range
     Children:
     - Name: Low
+      Id: g=2dd6f48b70c11d1f4cda52c0af17089d
       Type: BaseDataVariableType
       DataType: Double
     - Name: High
+      Id: g=87d9048eacf649872addb792aafeddf7
       Type: BaseDataVariableType
       DataType: Double

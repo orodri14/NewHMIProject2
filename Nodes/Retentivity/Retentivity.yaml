@@ -1,56 +1,71 @@
 Name: Retentivity
+Id: g=f8c743e10b30e36ee1c6631acef2c52e
 Type: RetentivityCategoryFolder
 Children:
 - Name: SecurityRetentivityStorage
+  Id: g=8a2564a9c69ef86e9160e91f43fb1db2
   Type: RetentivityStorage
   Children:
   - Name: Nodes
+    Id: g=3459e1e97bd5d9f608496dbf1dd26ddc
     Type: BaseObjectType
     Children:
     - Name: Node1
+      Id: g=fdf88f5115a4d8921649cac8636d6514
       Type: NodePointer
       DataType: NodeId
       Value: "/Objects/NewHMIProject2/Security"
       Children:
       - Name: Kind
+        Id: g=b31a7da0734989cb2d40bffde6041515
         Type: PropertyType
         DataType: NodeId
       - Name: NodeClass
+        Id: g=cd4d2bd8fed1461463c3bf234489591c
         Type: PropertyType
         DataType: NodePointerNodeClass
         Value: 2
   - Name: WriteDelay
+    Id: g=2f92c927118e702b5655a97efd52d3e2
     Type: BaseDataVariableType
     DataType: Duration
     ReferenceType: HasProperty
   - Name: DeltaObserverEnabled
+    Id: g=d0c59a817c8aed2313577a73af36a229
     Type: BaseDataVariableType
     DataType: Boolean
     ReferenceType: HasProperty
     Value: true
 - Name: AlarmsRetentivityStorage
+  Id: g=9a42bb0ba70283c7c974b68eb5888fcb
   Type: RetentivityStorage
   Children:
   - Name: Nodes
+    Id: g=33563d2b8a9d3945366838eef881549a
     Type: BaseObjectType
     Children:
     - Name: Node1
+      Id: g=9874933f19fceb09c03ec0528c72887b
       Type: NodePointer
       DataType: NodeId
       Value: "/Objects/NewHMIProject2/Alarms"
       Children:
       - Name: Kind
+        Id: g=c50bd450b2253703fb7815bb6f13a09c
         Type: PropertyType
         DataType: NodeId
       - Name: NodeClass
+        Id: g=6fce013124fa9006e32a71ce60403d0f
         Type: PropertyType
         DataType: NodePointerNodeClass
         Value: 2
   - Name: WriteDelay
+    Id: g=c80168dafe57f61d09a934b68d63f5f4
     Type: BaseDataVariableType
     DataType: Duration
     ReferenceType: HasProperty
   - Name: DeltaObserverEnabled
+    Id: g=3ae53f91ccf64025a18ce75559fadde2
     Type: BaseDataVariableType
     DataType: Boolean
     ReferenceType: HasProperty

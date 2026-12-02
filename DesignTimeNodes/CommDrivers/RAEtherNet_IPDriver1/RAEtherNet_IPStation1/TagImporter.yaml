@@ -1,13 +1,16 @@
 Name: TagImporter
+Id: g=7c45c742817ceef2ad6625e7364c6763
 Type: RAEtherNetIPTagImporter
 OwnerId: ns=2;g=5eeb8905007ffcc10b02df1348984b9e
 Children:
 - Name: IgnoredPLCItems
+  Id: g=731ed6f16ac2ecbbb01fe1d28c428ee1
   Type: BaseDataVariableType
   DataType: BaseDataType
   ValueRank: OneDimension
   ArrayDimensions: [0]
 - Name: IgnoredHMIItems
+  Id: g=5904ddee61789003f5c13d8fcdbd90a8
   Type: BaseDataVariableType
   DataType: NodeId
   ValueRank: OneDimension

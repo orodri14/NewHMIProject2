@@ -1,4 +1,5 @@
 Name: RAEtherNet_IPDriver1
+Id: g=8235c30511ee94d90a4238972155d3e0
 Type: RAEtherNetIPDriver
 Children:
 - File: RAEtherNet_IPStation1/RAEtherNet_IPStation1.yaml

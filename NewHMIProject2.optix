@@ -29,11 +29,15 @@ Project:
    Uri: 'urn:FTOptix:CommunicationDriver'
    Module: FTOptix.CommunicationDriver
    Version: 3.0
+  10:
+   Uri: 'urn:FTOptix:OPCUAServer'
+   Module: FTOptix.OPCUAServer
+   Version: 1.2
  Statistics:
-  TotalNodeCount: 88
-  Objects: 35
+  TotalNodeCount: 93
+  Objects: 37
   ObjectTypes: 0
-  Variables: 53
+  Variables: 56
   VariableTypes: 0
   DataTypes: 0
   Methods: 0

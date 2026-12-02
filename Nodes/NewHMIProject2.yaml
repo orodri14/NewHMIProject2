@@ -1,51 +1,64 @@
 Name: NewHMIProject2
+Id: g=15089d8087b101a0f9e07ca79c73c7e8
 Type: ProjectFolder
 Children:
 - Name: Localization
+  Id: g=6848d539edd20a3bc8359abbd42b4d92
   Type: PropertyGroup
   Children:
   - Name: Locales
+    Id: g=5fdea17ce644166c4e6a1dfde4b7a668
     Type: BaseDataVariableType
     DataType: LocaleId
     ValueRank: OneDimension
     ArrayDimensions: [0]
     Value: ["en-US"]
   - Name: LocaleFallbackList
+    Id: g=74385005b0574388b2f53a901a34b447
     Type: BaseDataVariableType
     DataType: LocaleId
     ValueRank: OneDimension
     ArrayDimensions: [0]
     Value: ["en-US"]
 - Name: Authentication
+  Id: g=3f0d5ea5212edf4b141b3378b0fe36e7
   Type: PropertyGroup
   Children:
   - Name: DefaultUserFolder
+    Id: g=fb853c1c30ea310d03bfe14d7ce5c12c
     Type: NodePointer
     DataType: NodeId
     Value: "/Objects/NewHMIProject2/Security/Users"
     Children:
     - Name: Kind
+      Id: g=7c8159110f1c4fc750aeca4b9363ec59
       Type: PropertyType
       DataType: NodeId
       Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
 - Name: PasswordPolicy
+  Id: g=7bd812c9ee65ba6128e7c177e7f79229
   Type: PasswordPolicy
   Children:
   - Name: MaximumPasswordAge
+    Id: g=80d1528495ec2ca4b5a603bd95d8b129
     Type: BaseDataVariableType
     DataType: UInt16
   - Name: EnforcePasswordHistory
+    Id: g=a0f4054bea2f901d062a7a93021ccc76
     Type: BaseDataVariableType
     DataType: Byte
     Value: 1
   - Name: MinimumPasswordAge
+    Id: g=9ee63d0d8af383ae005f29441be583ae
     Type: BaseDataVariableType
     DataType: UInt16
   - Name: MinimumPasswordLength
+    Id: g=a801aba6a1159e84b736a22567fd70f6
     Type: BaseDataVariableType
     DataType: Byte
     Value: 8
 - Name: AlarmConfiguration
+  Id: g=4923007c1b3e5ef8024f31e3e985d6b6
   Type: PropertyGroup
 - File: Model/Model.yaml
 - File: Converters/Converters.yaml

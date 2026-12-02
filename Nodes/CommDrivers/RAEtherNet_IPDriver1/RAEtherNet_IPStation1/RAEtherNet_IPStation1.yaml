@@ -3,96 +3,120 @@ Id: g=5eeb8905007ffcc10b02df1348984b9e
 Type: RAEtherNetIPStation
 Children:
 - Name: Route
+  Id: g=a2d0e262045be2961d4d728e09a15a64
   Type: BaseDataVariableType
   DataType: String
 - Name: StationStatusVariables
+  Id: g=9292fb4b8c124f9c98226bfe6a5a0580
   Type: PropertyGroup
   Children:
   - Name: ActiveDataItems
+    Id: g=0c694d6b607b4b7f403ce781d61eabaa
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: ActivityCounter
+    Id: g=8378ab9b08798a6da3ad3b23b39e8aaa
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: CatalogNumber
+    Id: g=c40370e9bcbfe0da578e1d089884af91
     Type: BaseDataVariableType
     DataType: String
     AccessLevel: Read
   - Name: ControllerName
+    Id: g=67d8cba2eb5af3bd2253465d668c4e9f
     Type: BaseDataVariableType
     DataType: String
     AccessLevel: Read
   - Name: FailedDataItems
+    Id: g=c85c22c881e583a838abe20765d3ce8e
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: MajorRev
+    Id: g=bbbfa627f702bfc6556d264b3f6f01b5
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: MinorRev
+    Id: g=f125c4ad9c35e28af21f8f1aa52db95d
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: Mode
+    Id: g=b1289f07ff43088aecf9f58b701a6170
     Type: BaseDataVariableType
     DataType: String
     AccessLevel: Read
   - Name: OptimizedBlocks
+    Id: g=d30d84794177f7f5e18fd0a2d70ea24c
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: Path
+    Id: g=9eee0760a539eac242b1e11630b41f7a
     Type: BaseDataVariableType
     DataType: String
     AccessLevel: Read
   - Name: Present
+    Id: g=93d9898677760045de783f0d708a8c81
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: ProductCode
+    Id: g=ae6f5997ef5c2a5063b2c09da81d1a4b
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: ProductType
+    Id: g=91233a8a446013ca126f8409388c21ed
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
   - Name: RecoverableMajorFaults
+    Id: g=1a96540936e3e677436df513126eefcc
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: RecoverableMinorFaults
+    Id: g=fe80eb22efc197478dce5e797a74b909
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: RunMode
+    Id: g=f7532d00d9126d50f337f80ea7b3234a
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: Synchronized
+    Id: g=a2802ee3f510336dc993c8dae2467be5
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: SyncState
+    Id: g=a873280ce2c184d9f8a2b840b85ab8f6
     Type: BaseDataVariableType
     DataType: String
     AccessLevel: Read
   - Name: UnrecoverableMajorFaults
+    Id: g=07cb7133e07700f7099c230766b91bc3
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: UnrecoverableMinorFaults
+    Id: g=9913d3ad14cb6c745bfd02314554202f
     Type: BaseDataVariableType
     DataType: Boolean
     AccessLevel: Read
   - Name: Vendor
+    Id: g=67a82cc163857733400e47b31d8f49ec
     Type: BaseDataVariableType
     DataType: UInt32
     AccessLevel: Read
 - Name: OperationCode
+  Id: g=161504fadc8c164f8e2594bec75ea4f2
   Type: BaseDataVariableType
   DataType: CommunicationOperationCode
   AccessLevel: Read
@@ -116,11 +140,13 @@ Children:
   Direction: Forward
 - File: Tags/Tags.yaml
 - Name: Types
+  Id: g=8781764de21aeb3c28eac5aec0556602
   Type: FolderType
   Children:
   - File: DataTypes/DataTypes.yaml
   - File: VariableTypes/VariableTypes.yaml
 - Name: Timeout
+  Id: g=1ad444e23a4388f265884d9fede26c7d
   Type: BaseDataVariableType
   DataType: Duration
   Value: "0:00:02:00.0000000"

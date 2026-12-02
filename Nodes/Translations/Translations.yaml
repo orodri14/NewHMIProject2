@@ -1,7 +1,9 @@
 Name: Translations
+Id: g=7a794f6370c1bee66e56213e35e9ccb2
 Type: TranslationsCategoryFolder
 Children:
 - Name: LocalizationDictionary1
+  Id: g=67df4c512e1d3d0b86832d402df8b169
   Type: LocalizationDictionary
   DataType: String
   ValueRank: OneOrMoreDimensions
