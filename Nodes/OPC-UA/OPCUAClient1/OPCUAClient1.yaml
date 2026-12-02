@@ -10,11 +10,11 @@ Children:
 - Name: MinimumMessageSecurityMode
   Id: g=e4befc7f0707279eb3ed7ca692dd0072
   Type: BaseDataVariableType
-  DataType: ns=11;MessageSecurityModeEnum
+  DataType: ns=13;MessageSecurityModeEnum
 - Name: MinimumSecurityPolicy
   Id: g=1b20fdac3385a7f1cbd5c7389fcb9b88
   Type: BaseDataVariableType
-  DataType: ns=11;SecurityPolicyEnum
+  DataType: ns=13;SecurityPolicyEnum
 - Name: UserIdentityType
   Id: g=91114f00a4888a470512ae43cf067d5a
   Type: BaseDataVariableType
@@ -38,29 +38,29 @@ Children:
   Id: g=b0f666e96cb04394a9ebca6a98b3742e
   Type: BaseObjectType
 - Class: Reference
-  Target: ns=11;i=8
+  Target: ns=13;i=8
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=9
+  Target: ns=13;i=9
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=54
+  Target: ns=13;i=54
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=57
+  Target: ns=13;i=57
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=91
+  Target: ns=13;i=91
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=60
+  Target: ns=13;i=60
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=63
+  Target: ns=13;i=63
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=83
+  Target: ns=13;i=83
   Direction: Forward
 - Class: Reference
-  Target: ns=11;i=75
+  Target: ns=13;i=75
   Direction: Forward
