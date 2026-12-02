@@ -31,3 +31,10 @@ Children:
     - Name: High
       Type: BaseDataVariableType
       DataType: Double
+- Name: NodePointer1
+  Type: NodePointer
+  DataType: NodeId
+  Children:
+  - Name: Kind
+    Type: PropertyType
+    DataType: NodeId
