@@ -1,0 +1,44 @@
+Project:
+ Name: NewHMIProject2
+ GUID: c2736b467761334dd7d0a82d83d7dd87
+ ProjectNamespaceIndex: 7
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.6
+ CoreVersion: 4.2
+ Dependencies:
+  2:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 5.0
+  4:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 7.1
+  6:
+   Uri: 'urn:FTOptix:Retentivity'
+   Module: FTOptix.Retentivity
+   Version: 1.0
+  8:
+   Uri: 'urn:FTOptix:RAEtherNetIP'
+   Module: FTOptix.RAEtherNetIP
+   Version: 6.3
+  9:
+   Uri: 'urn:FTOptix:CommunicationDriver'
+   Module: FTOptix.CommunicationDriver
+   Version: 3.0
+ Statistics:
+  TotalNodeCount: 77
+  Objects: 34
+  ObjectTypes: 0
+  Variables: 43
+  VariableTypes: 0
+  DataTypes: 0
+  Methods: 0
+  References: 6
+  ReferenceTypes: 0
+  Files: 24
+ Nodes:
+ - File: Nodes/NewHMIProject2.yaml
