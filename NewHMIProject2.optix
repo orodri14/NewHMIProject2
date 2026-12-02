@@ -30,10 +30,10 @@ Project:
    Module: FTOptix.CommunicationDriver
    Version: 3.0
  Statistics:
-  TotalNodeCount: 78
+  TotalNodeCount: 86
   Objects: 35
   ObjectTypes: 0
-  Variables: 43
+  Variables: 51
   VariableTypes: 0
   DataTypes: 0
   Methods: 0
